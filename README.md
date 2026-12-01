@@ -27,7 +27,3 @@ Status: zmiany organizacyjne i nowy moduł punktu 1, jeszcze niewykonane w SAS W
 - `00_setup.sas` tworzy `proj.dane` ze znormalizowanymi CONTACT i Y, stosując walidację z działającego modułu 05. Seed = 20261125. Każdy moduł korzysta z setupu, a osoba 5 dopisuje tylko row_id i Y_original w WORK. Nie zmieniono list zmiennych, kolejności VAR w PROC MI, liczby imputacji i iteracji, kategorii referencyjnych, estymacji, siatki MNAR ani kryteriów porównania.
 - Setup nie otwiera ODS PDF. Każda analiza ma własny PDF. `00_run_all.sas` przekazuje jedną ścieżkę i ustala kolejność (podsumowanie na końcu).
 - Nowy skrypt punktu 1 obejmuje MEANS, UNIVARIATE, histogram, boxplot, częstości i wykresy cech skokowych, odsetek Y=1 wśród znanych odpowiedzi, braki według kanału i PROC MI NIMPUTE=0. Nie zastępuje materiałów Osoby 1, jeśli już je przygotowała.
-
-## Czego jeszcze nie zmieniono
-
-Nie dodano ESTIMATE/LSMEANS do MCAR, dodatkowego modelu MAR z CONTACT=0, formalnego śladu iteracji Y ani IPW. To osobne decyzje analityczne; nie są konieczne do uporządkowania ścieżek. Nadal należy potwierdzić zakres materiałów Osoby 1, raport Osoby 4 i Git. Złożenie końcowego raportu i niezależny test odtwarzalności pozostają po stronie zespołu. Opcjonalne skrypty testu i kontroli referencji nie wchodzą w skład repozytorium. Zapis PDF i zbiorów o istniejących nazwach może je nadpisać. Nie ma oryginalnej treści polecenia prowadzącego.
